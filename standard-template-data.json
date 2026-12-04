@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.2.0",
-    "generatedAt": "2026-12-01T11:49:41.061875547Z",
+    "version": "1.3.0",
+    "generatedAt": "2026-12-04T07:27:34.400031210Z",
     "templateType": "trip_j",
     "propertyId": "e40a2d36-d536-4f62-81ff-1af7cd30edaf",
     "homepageId": "01a22ba9-bae0-736a-9031-24e3534a3b88"
@@ -22,7 +22,7 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 00분\n※ 23시 이후 입실하는 경우에는 펜션으로 사전 연락 필수 (협의 없이 방문 시 입실 거부 가능, 환불 불가)",
-    "usageGuide": "[공지사항]\n- 개인 취사도구(가스버너후라이팬 등) 반입사용 금지, 적발 시 퇴실 조치.\n- 객실에 후라이팬 없으며 기름 조리 및 포장회 제외 해산물 반입 불가.\n- 필요 시 안내실에서 취사도구 사용 가능(입실 후 문의).\n- 현장 결제 시 부가세 별도 부과.\n- 한국어 소통 불가 시 예약 불가.\n- 한국어로 의사소통 가능한 분만 예약 가능합니다. (Reservation is not available if you cannot communicate in Korean.)\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 00분\n※ 23시 이후 입실하는 경우에는 펜션으로 사전 연락 필수 (협의 없이 방문 시 입실 거부 가능, 환불 불가)\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n※ 침구추가시 10,000원\n※ 인원추가비용에 침구류 미포함으로 별도 결제필요\n※ 현장결제\n※ 유아 무료이나 인원수에 포함\n\n[공용바베큐]\n- 바베큐 형태: 숯불\n- 이용 객실: 전 객실\n- 이용 요금: 20,000원 (숯 추가 시 10,000원) (1박기준/현장결제)\n- 이용 시간: 입실 후 ~ 22:00\n- 우천 시 이용 불가\n※ 신청 시간: 입실 1시간 전 예약가능\n\n[개별바베큐]\n- 바베큐 형태: 전기그릴 (숯불 안됨)\n- 이용 객실: 전 객실\n- 이용 요금: 20,000원 (1박기준/현장결제)\n- 이용 시간: 제한없음\n- 동계 시 이용 가능\n- 우천 시 이용 가능 \n※ 신청 시간: 입실 1시간 전 예약\n\n[공용수영장]\n- 운영 기간: 26년 5월 23일~9월 30일\n※ 현장 상황에 따라 변동 될 수 있음\n※ 수영장 이용 시 사전 연락 바랍니다\n- 이용 요금: 무료\n- 이용 시간: 입실 후 ~ 20:00\n- 이용 복장: 상의/하의 수영복, 래시가드 (면티류 금지)\n- 수영장 크기: 18m x 8m x 1.6m\n※ 무릎부터 깊어지는 구조\n- 우천 시 이용 가능\n※ 연박의 경우 11:00부터 이용 가능\n※ 아쿠아슈즈 착용\n※ 반려동물 동반 불가\n\n[개별수영장]\n- 이용 객실: 별 여덟, 달 여덟\n- 이용 요금: 미온수 사용 시 30,000원 (1박기준/현장결제)\n- 이용 시간: ~22:00\n- 이용 복장: 상의/하의 수영복, 래시가드 (면티류 금지)\n- 수영장 크기: 4.3m x 2m x 0.8m\n※ 아쿠아슈즈 착용\n※ 반려동물 동반 불가\n\n[애견동반]\n- 이용 객실: 달하나~달아홉 객실\n- 이용 요금: 1마리당 20,000원 (1박기준/현장결제)\n- 제한 무게: 10kg\n- 제한 마릿수: 제한없음\n- 반려동물 허용 종류: 개\n- 제한 사항: 대형견 입실금지, 애견동반시 스파사용불가\n- 애견 비품: 없음\n\n[스파]\n- 이용 객실: 달하나~달아홉 객실\n- 이용 시간: 입실 후 ~ 22:00\n- 입욕제 사용 불가\n※ 1일 1회 사용 가능\n※ 반려동물 동반 불가\n\n[편의 및 주변 시설]\n- 엘레베이터 미보유\n- 와이파이 보유\n- OTT 이용 가능\n※ 유튜브 이용 가능\n※ OTT 개인계정 필요\n\n- 매점\n※ 펜션 1층에 CU 편의점이 있습니다.\n\n- 지세포 씨월드, 조선해양박물관: 차량 15분\n- 와현 해수욕장: 차량 12분\n- 구조라 해수욕장, 구조라 유람선 선착장(외도.해금강 관람): 차량 10분\n- 망치 해수욕장: 차량 5분\n- 학동 해수욕장: 차량 15분\n- 바람의 언덕. 해금강: 차량 20분\n\n[주차장]\n- 주차장 보유 \n※ 주차장은 2층입니다\n- 전기차 충전기 이용 불가\n\n[교통편]\n[자가용 이용 시]\n- 지번 주소 : 경남 거제시 일운면 망치리 733-33\n- 도로명 주소 : 경남 거제시 일운면 거제대로 1484\n\n[대중교통 이용 시]\n- 고현버스터미널 67-1 버스 탑승 - '양화펜션촌' 하차 - 도보 1분 거리\n\n[주변관광지와의 거리]\n- 구조라해수욕장 - 펜션에서 차량으로 약 2분\n- 학동흑진주몽돌해변 - 펜션에서 차량으로 약 7분\n- 외도보타니아 - 펜션에서 차량으로 약 9분\n- 신선대 - 펜션에서 차량으로 약 16분\n- 바람의언덕 - 펜션에서 차량으로 약 17분\n- 해금강 - 펜션에서 차량으로 약 18분",
+    "usageGuide": "- 개인 취사도구(가스버너후라이팬 등) 반입사용 금지, 적발 시 퇴실 조치.\n- 객실에 후라이팬 없으며 기름 조리 및 포장회 제외 해산물 반입 불가.\n- 필요 시 안내실에서 취사도구 사용 가능(입실 후 문의).\n- 현장 결제 시 부가세 별도 부과.\n- 한국어 소통 불가 시 예약 불가.\n- 한국어로 의사소통 가능한 분만 예약 가능합니다. (Reservation is not available if you cannot communicate in Korean.)\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 00분\n※ 23시 이후 입실하는 경우에는 펜션으로 사전 연락 필수 (협의 없이 방문 시 입실 거부 가능, 환불 불가)\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 10,000원, 유아 무료\n(1박기준/현장결제)\n※ 침구추가시 10,000원\n※ 인원추가비용에 침구류 미포함으로 별도 결제필요\n※ 현장결제\n※ 유아 무료이나 인원수에 포함\n\n[공용바베큐]\n- 바베큐 형태: 숯불\n- 이용 객실: 전 객실\n- 이용 요금: 20,000원 (숯 추가 시 10,000원) (1박기준/현장결제)\n- 이용 시간: 입실 후 ~ 22:00\n- 우천 시 이용 불가\n※ 신청 시간: 입실 1시간 전 예약가능\n\n[개별바베큐]\n- 바베큐 형태: 전기그릴 (숯불 안됨)\n- 이용 객실: 전 객실\n- 이용 요금: 20,000원 (1박기준/현장결제)\n- 이용 시간: 제한없음\n- 동계 시 이용 가능\n- 우천 시 이용 가능 \n※ 신청 시간: 입실 1시간 전 예약\n\n[공용수영장]\n- 운영 기간: 26년 5월 23일~9월 30일\n※ 현장 상황에 따라 변동 될 수 있음\n※ 수영장 이용 시 사전 연락 바랍니다\n- 이용 요금: 무료\n- 이용 시간: 입실 후 ~ 20:00\n- 이용 복장: 상의/하의 수영복, 래시가드 (면티류 금지)\n- 수영장 크기: 18m x 8m x 1.6m\n※ 무릎부터 깊어지는 구조\n- 우천 시 이용 가능\n※ 연박의 경우 11:00부터 이용 가능\n※ 아쿠아슈즈 착용\n※ 반려동물 동반 불가\n\n[개별수영장]\n- 이용 객실: 별 여덟, 달 여덟\n- 이용 요금: 미온수 사용 시 30,000원 (1박기준/현장결제)\n- 이용 시간: ~22:00\n- 이용 복장: 상의/하의 수영복, 래시가드 (면티류 금지)\n- 수영장 크기: 4.3m x 2m x 0.8m\n※ 아쿠아슈즈 착용\n※ 반려동물 동반 불가\n\n[애견동반]\n- 이용 객실: 달하나~달아홉 객실\n- 이용 요금: 1마리당 20,000원 (1박기준/현장결제)\n- 제한 무게: 10kg\n- 제한 마릿수: 제한없음\n- 반려동물 허용 종류: 개\n- 제한 사항: 대형견 입실금지, 애견동반시 스파사용불가\n- 애견 비품: 없음\n\n[스파]\n- 이용 객실: 달하나~달아홉 객실\n- 이용 시간: 입실 후 ~ 22:00\n- 입욕제 사용 불가\n※ 1일 1회 사용 가능\n※ 반려동물 동반 불가\n\n[편의 및 주변 시설]\n- 엘레베이터 미보유\n- 와이파이 보유\n- OTT 이용 가능\n※ 유튜브 이용 가능\n※ OTT 개인계정 필요\n\n- 매점\n※ 펜션 1층에 CU 편의점이 있습니다.\n\n- 지세포 씨월드, 조선해양박물관: 차량 15분\n- 와현 해수욕장: 차량 12분\n- 구조라 해수욕장, 구조라 유람선 선착장(외도.해금강 관람): 차량 10분\n- 망치 해수욕장: 차량 5분\n- 학동 해수욕장: 차량 15분\n- 바람의 언덕. 해금강: 차량 20분\n\n[주차장]\n- 주차장 보유 \n※ 주차장은 2층입니다\n- 전기차 충전기 이용 불가\n\n[교통편]\n[자가용 이용 시]\n- 지번 주소 : 경남 거제시 일운면 망치리 733-33\n- 도로명 주소 : 경남 거제시 일운면 거제대로 1484\n\n[대중교통 이용 시]\n- 고현버스터미널 67-1 버스 탑승 - '양화펜션촌' 하차 - 도보 1분 거리\n\n[주변관광지와의 거리]\n- 구조라해수욕장 - 펜션에서 차량으로 약 2분\n- 학동흑진주몽돌해변 - 펜션에서 차량으로 약 7분\n- 외도보타니아 - 펜션에서 차량으로 약 9분\n- 신선대 - 펜션에서 차량으로 약 16분\n- 바람의언덕 - 펜션에서 차량으로 약 17분\n- 해금강 - 펜션에서 차량으로 약 18분",
     "reservationGuide": "- 개인 취사도구(가스버너후라이팬 등) 반입사용 금지, 적발 시 퇴실 조치.\n- 객실에 후라이팬 없으며 기름 조리 및 포장회 제외 해산물 반입 불가.\n- 필요 시 안내실에서 취사도구 사용 가능(입실 후 문의).\n- 현장 결제 시 부가세 별도 부과.\n- 한국어 소통 불가 시 예약 불가.\n- 한국어로 의사소통 가능한 분만 예약 가능합니다. (Reservation is not available if you cannot communicate in Korean.)",
     "province": "도/시",
     "city": "시/군/구",
@@ -175,7 +175,7 @@
         "id": "3d978209-9789-4bec-ac6f-56cabfb80a5a",
         "name": "애견동반",
         "description": "",
-        "usageGuide": "- 이용 객실: 전객실\n- 이용 요금: 1마리당 20,000원 (1박기준/현장결제)\n- 제한 무게: 10kg\n- 제한 마릿수: 제한없음\n- 반려동물 허용 종류: 개\n- 제한 사항: 대형견 입실금지, 애견동반시 스파사용불가\n- 애견 비품: 없음",
+        "usageGuide": "- 이용 객실: 달하나~달아홉 객실\n- 이용 요금: 1마리당 20,000원 (1박기준/현장결제)\n- 제한 무게: 10kg\n- 제한 마릿수: 제한없음\n- 반려동물 허용 종류: 개\n- 제한 사항: 대형견 입실금지, 애견동반시 스파사용불가\n- 애견 비품: 없음",
         "displayOrder": 2,
         "images": [
           {
@@ -589,7 +589,7 @@
   "rooms": [
     {
       "id": "586b27fd-bbc3-4cc4-bfe8-b2fe5bc90c66",
-      "name": "별 넷(2층,오션뷰,스파)",
+      "name": "별 넷(2층,오션뷰,스파,애견불가)",
       "description": "원룸형, 침대룸(퀸침대1)+주방1+화장실1\r\n바다전망, 15.00평\r\n스파/월풀,TV,에어컨,냉장고,취사시설/도구,전기밥솥,전자레인지,욕실용품,남녀공용,금연,와이파이",
       "roomInfo": "",
       "usageGuide": "원룸형: 침대룸1(퀸)+주방+화장실\r\n\r\n[인원추가]\r\n성인(8세부터 ~ 성인) : 1인 20,000원\r\n아동(24개월 초과 ~ 7세) : 1인 10,000원\r\n유아(24개월 이하) : 무료이나 인원수에 포함 \r\n※ 침구추가시 10,000원\r\n※ 인원추가비용에 침구류 미포함으로 별도 결제필요\r\n※ 현장결제\r\n\r\n※ 인원 기준에 따라 추가요금이 적용될 수 있으며, 허위 인원 등록 시 입실이 제한될 수 있습니다.",
@@ -658,7 +658,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a22afd-5dca-72cc-be65-38ea2f05fa3a",
+              "id": "01a23aa6-edd9-7a42-a1db-714b02fe1efe",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/6Qe9IGmgLRWc.jpg",
               "sortOrder": 1,
               "description": "",
@@ -668,7 +668,7 @@
           ],
           "interior": [
             {
-              "id": "01a22afd-5dca-7361-afc4-901c42cd2030",
+              "id": "01a23aa6-edd9-7aea-9aa8-8bdab9ffff2e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/4rEqPt6SG7ho.jpg",
               "sortOrder": 2,
               "description": "",
@@ -676,7 +676,7 @@
               "blockId": null
             },
             {
-              "id": "01a22afd-5dca-7474-89c5-3f90e5db5e3e",
+              "id": "01a23aa6-edd9-7bc5-9dea-cc5634b1de68",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/2Z84GwbNTLdj.jpg",
               "sortOrder": 3,
               "description": "",
@@ -684,7 +684,7 @@
               "blockId": null
             },
             {
-              "id": "01a22afd-5dca-75af-a2da-43543c9d3273",
+              "id": "01a23aa6-edd9-7c4a-9b5d-6306771574d8",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/fkR4VuJzbHpX.jpg",
               "sortOrder": 4,
               "description": "",
@@ -692,7 +692,7 @@
               "blockId": null
             },
             {
-              "id": "01a22afd-5dca-7787-931e-2113ae57392b",
+              "id": "01a23aa6-edd9-7cd1-99c4-dfa6c3261be9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/6FWPRI5bejKk.jpg",
               "sortOrder": 5,
               "description": "",
@@ -700,7 +700,7 @@
               "blockId": null
             },
             {
-              "id": "01a22afd-5dca-784b-9eac-1e192a56b7f7",
+              "id": "01a23aa6-edd9-7d4a-b5c5-81c28f30edff",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/DWVz7m9BgFci.jpg",
               "sortOrder": 6,
               "description": "",
@@ -708,7 +708,7 @@
               "blockId": null
             },
             {
-              "id": "01a22afd-5dca-78fc-a872-3722a4fa8c98",
+              "id": "01a23aa6-edd9-7d9a-89ae-cf867bd90535",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/9r0eQJbExuzT.jpg",
               "sortOrder": 7,
               "description": "",
@@ -716,7 +716,7 @@
               "blockId": null
             },
             {
-              "id": "01a22afd-5dca-7a40-8c5f-d5c8e3efad53",
+              "id": "01a23aa6-edd9-7e03-aa73-25cd3a4bf026",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/IaDmNpczgYQj.jpg",
               "sortOrder": 8,
               "description": "",
@@ -724,7 +724,7 @@
               "blockId": null
             },
             {
-              "id": "01a22afd-5dca-7b9f-9b7c-57b2e2323c24",
+              "id": "01a23aa6-edd9-7e74-a2e5-b05e4a17267a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/rScdWZh8Omos.jpg",
               "sortOrder": 9,
               "description": "",
@@ -732,7 +732,7 @@
               "blockId": null
             },
             {
-              "id": "01a22afd-5dca-7cb4-913b-355ffdc52b7e",
+              "id": "01a23aa6-edd9-7f37-a7df-4ebe32f63458",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/XTa1UvAHZkPI.jpg",
               "sortOrder": 10,
               "description": "",
@@ -747,7 +747,7 @@
     },
     {
       "id": "d88efd97-a190-4ed0-959e-54f457e1c257",
-      "name": "별 다섯(2층,오션뷰,스파)",
+      "name": "별 다섯(2층,오션뷰,스파,애견불가)",
       "description": "원룸형, 침대룸(퀸침대1)+주방1+화장실1\r\n바다전망, 18.00평\r\n스파/월풀,TV,에어컨,냉장고,취사시설/도구,전기밥솥,전자레인지,욕실용품,남녀공용,금연,와이파이",
       "roomInfo": "",
       "usageGuide": "원룸형: 침대룸1(퀸)+주방+화장실\r\n\r\n[인원추가]\r\n성인(8세부터 ~ 성인) : 1인 20,000원\r\n아동(24개월 초과 ~ 7세) : 1인 10,000원\r\n유아(24개월 이하) : 무료이나 인원수에 포함 \r\n※ 침구추가시 10,000원\r\n※ 인원추가비용에 침구류 미포함으로 별도 결제필요\r\n※ 현장결제\r\n\r\n※ 인원 기준에 따라 추가요금이 적용될 수 있으며, 허위 인원 등록 시 입실이 제한될 수 있습니다.",
@@ -816,7 +816,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a22b00-b994-71b6-a0c8-87a8d5f7e878",
+              "id": "01a23aa7-b8bc-7c57-9b1a-1762a0281df9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/raKQDfnpWBPH.jpg",
               "sortOrder": 1,
               "description": "",
@@ -826,7 +826,7 @@
           ],
           "interior": [
             {
-              "id": "01a22b00-b994-72e2-bc5d-415be17899fa",
+              "id": "01a23aa7-b8bc-7daa-afa0-ce87610659b1",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/4mHdseFr1Eqg.jpg",
               "sortOrder": 2,
               "description": "",
@@ -834,7 +834,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b994-7500-b4c6-82145f025773",
+              "id": "01a23aa7-b8bc-7fe4-851c-a49288b5069f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/pMe2Sv1W3R7J.jpg",
               "sortOrder": 3,
               "description": "",
@@ -842,7 +842,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b994-763d-9ed6-1c4010dcaeeb",
+              "id": "01a23aa7-b8bd-71c1-a1a6-972694c7ad9f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/qT6uPR9AOi0W.jpg",
               "sortOrder": 4,
               "description": "",
@@ -850,7 +850,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b994-7702-b205-d66b997a63b3",
+              "id": "01a23aa7-b8bd-7247-ba0a-ad00c5760962",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/RyWGIqhMogxE.jpg",
               "sortOrder": 5,
               "description": "",
@@ -858,7 +858,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b994-79a0-9893-75c734d4c5fb",
+              "id": "01a23aa7-b8bd-742a-8314-c491e545b02a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/SZYVXabPweNv.jpg",
               "sortOrder": 6,
               "description": "",
@@ -866,7 +866,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b994-7a1c-b7db-ee7f5d1310ab",
+              "id": "01a23aa7-b8bd-7482-a1a1-89676746d851",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/kIrb8Yvw2ABy.jpg",
               "sortOrder": 7,
               "description": "",
@@ -874,7 +874,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b994-7bb2-87c6-bd0ef92eaa7e",
+              "id": "01a23aa7-b8bd-75e3-ba11-fbe0e31899b6",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/7pNhI0Y86RWw.jpg",
               "sortOrder": 8,
               "description": "",
@@ -882,7 +882,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b994-7c47-8d94-9cd318679dc1",
+              "id": "01a23aa7-b8bd-76bd-9d16-69d71376ac71",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/9uOMyYLqTklK.jpg",
               "sortOrder": 9,
               "description": "",
@@ -890,7 +890,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b994-7c90-9d8c-88772f4ec55e",
+              "id": "01a23aa7-b8bd-7728-a0d1-b976623b1c21",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/NQl70jv1Jrmc.jpg",
               "sortOrder": 10,
               "description": "",
@@ -905,7 +905,7 @@
     },
     {
       "id": "eb910a1b-3993-4560-8825-1a06c989ecc6",
-      "name": "별 여섯(2층,오션뷰,스파)",
+      "name": "별 여섯(2층,오션뷰,스파,애견불가)",
       "description": "원룸형, 침대룸(퀸침대1)+주방1+화장실1\r\n바다전망, 15.00평\r\n스파/월풀,TV,에어컨,냉장고,취사시설/도구,전기밥솥,전자레인지,욕실용품,남녀공용,금연,와이파이",
       "roomInfo": "",
       "usageGuide": "원룸형: 침대룸1(퀸)+주방+화장실\r\n\r\n[인원추가]\r\n성인(8세부터 ~ 성인) : 1인 20,000원\r\n아동(24개월 초과 ~ 7세) : 1인 10,000원\r\n유아(24개월 이하) : 무료이나 인원수에 포함 \r\n※ 침구추가시 10,000원\r\n※ 인원추가비용에 침구류 미포함으로 별도 결제필요\r\n※ 현장결제\r\n\r\n※ 인원 기준에 따라 추가요금이 적용될 수 있으며, 허위 인원 등록 시 입실이 제한될 수 있습니다.",
@@ -974,7 +974,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a22b00-b797-7198-8b7c-2726f9f8bac8",
+              "id": "01a23aa7-b987-7e88-85f2-13ff22cc3917",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/FrBKj6P0IEqp.jpg",
               "sortOrder": 1,
               "description": "",
@@ -984,7 +984,7 @@
           ],
           "interior": [
             {
-              "id": "01a22b00-b797-72dd-b960-962da7b5df58",
+              "id": "01a23aa7-b987-7ff1-b09a-82da524d4f0a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/i0uFDLCYBdyr.jpg",
               "sortOrder": 2,
               "description": "",
@@ -992,7 +992,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b797-7454-9566-a359a5a27629",
+              "id": "01a23aa7-b988-730b-8a02-6b9589a83bc8",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/hTqtygw3AXOB.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1000,7 +1000,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b797-772d-bf86-3663871001f6",
+              "id": "01a23aa7-b988-741a-bec9-b5630bea83cb",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/2KGszq8WrLXT.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1008,7 +1008,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b797-77a1-addd-0f0564291a78",
+              "id": "01a23aa7-b988-745a-8893-724a2e6e990a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/X9oC8aHVfbRP.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1016,7 +1016,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b797-79a2-bee6-6b2a09faca65",
+              "id": "01a23aa7-b988-74e5-aefa-9a462d0ec7f1",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/pWE1JV89Dbnx.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1024,7 +1024,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b797-7a9d-9f63-8dd697b4e6f7",
+              "id": "01a23aa7-b988-7778-8a02-a73db19ce08c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/Diw2g9nmJAUx.jpg",
               "sortOrder": 7,
               "description": "",
@@ -1032,7 +1032,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b797-7b05-b2af-5c6a01482e35",
+              "id": "01a23aa7-b988-77bd-a1b1-cc0dcdacb431",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/9dcV62qD0BXh.jpg",
               "sortOrder": 8,
               "description": "",
@@ -1040,7 +1040,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b797-7be5-a8a3-835c186282b4",
+              "id": "01a23aa7-b988-7968-b7be-72d0a72df3d5",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/GBHrEYy5h394.jpg",
               "sortOrder": 9,
               "description": "",
@@ -1048,7 +1048,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b797-7c23-b63f-e6716c5b6ecc",
+              "id": "01a23aa7-b988-79f1-949b-9edfd7600c73",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/PiYQmtL6p4DG.jpg",
               "sortOrder": 10,
               "description": "",
@@ -1056,7 +1056,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-b797-7cd4-a788-e2c3b570bded",
+              "id": "01a23aa7-b988-7b29-b805-fb9ff3b37cdb",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/60tZeVjughvp.jpg",
               "sortOrder": 11,
               "description": "",
@@ -1071,7 +1071,7 @@
     },
     {
       "id": "8b71407e-7f30-40a8-9128-f7d1bbe0a0e9",
-      "name": "별 일곱(3층,오션뷰,스파,복층)",
+      "name": "별 일곱(3층,오션뷰,스파,복층,애견불가)",
       "description": "복층형, 거실1+침대룸(퀸침대1)+주방1+화장실1\r\n바다전망, 24.00평\r\n스파/월풀,TV,에어컨,냉장고,취사시설/도구,전기밥솥,전자레인지,욕실용품,남녀공용,금연,와이파이",
       "roomInfo": "",
       "usageGuide": "복층형:\r\n-1층: 거실+주방+화장실\r\n-2층: 침대룸(퀸)\r\n\r\n[인원추가]\r\n성인(8세부터 ~ 성인) : 1인 20,000원\r\n아동(24개월 초과 ~ 7세) : 1인 10,000원\r\n유아(24개월 이하) : 무료이나 인원수에 포함 \r\n※ 침구추가시 10,000원\r\n※ 인원추가비용에 침구류 미포함으로 별도 결제필요\r\n※ 현장결제\r\n\r\n※ 인원 기준에 따라 추가요금이 적용될 수 있으며, 허위 인원 등록 시 입실이 제한될 수 있습니다.",
@@ -1140,7 +1140,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a22b00-bac0-7d5e-adf0-60fdc4ff683f",
+              "id": "01a23aa7-b9fd-7df2-97a2-e57b24bac1f6",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/lzgbxY417CJ2.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1150,7 +1150,7 @@
           ],
           "interior": [
             {
-              "id": "01a22b00-bac0-7e49-94cf-b1dc1a738be4",
+              "id": "01a23aa7-b9fd-7e65-bb41-575a1467476a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/3ly2CPqfxAXI.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1158,7 +1158,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-bac1-7088-b669-96957446a395",
+              "id": "01a23aa7-b9fd-7f20-94fe-7a4c4843427e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/d1DaLqKrCTmf.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1166,7 +1166,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-bac1-7283-8614-19d3576bbafd",
+              "id": "01a23aa7-b9fd-7f94-9496-f626d7dc1717",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/L4pjsyd3T6QU.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1174,7 +1174,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-bac1-73a0-a2d3-a311d21bb458",
+              "id": "01a23aa7-b9fd-7fcf-a46c-3cf8de93606d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/GAdmwaNnzKXu.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1189,7 +1189,7 @@
     },
     {
       "id": "ce04cf1d-efc0-47fa-9437-2912bfb0dd28",
-      "name": "별 여덟(3층,오션뷰,풀빌라,복층)",
+      "name": "별 여덟(3층,오션뷰,풀빌라,복층,애견불가)",
       "description": "복층형, 거실1+침대룸(퀸침대1)+주방1+화장실1+개별수영장\r\n바다전망, 27.00평\r\n풀빌라,개별수영장,TV,에어컨,냉장고,취사시설/도구,전기밥솥,전자레인지,욕실용품,남녀공용,금연,와이파이",
       "roomInfo": "",
       "usageGuide": "복층형:\r\n-1층: 거실+주방+화장실+개별수영장\r\n-2층: 침대룸(퀸)\r\n\r\n[인원추가]\r\n성인(8세부터 ~ 성인) : 1인 20,000원\r\n아동(24개월 초과 ~ 7세) : 1인 10,000원\r\n유아(24개월 이하) : 무료이나 인원수에 포함 \r\n※ 침구추가시 10,000원\r\n※ 인원추가비용에 침구류 미포함으로 별도 결제필요\r\n※ 현장결제\r\n\r\n※ 인원 기준에 따라 추가요금이 적용될 수 있으며, 허위 인원 등록 시 입실이 제한될 수 있습니다.",
@@ -1259,7 +1259,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a22b00-bb32-750d-9075-f407ead7608a",
+              "id": "01a23aa8-5685-73e0-a3d9-1ed0fcd234cd",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/KjzZ6DXbwA1i.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1269,7 +1269,7 @@
           ],
           "interior": [
             {
-              "id": "01a22b00-bb32-75b0-994b-ea6c63d32c53",
+              "id": "01a23aa8-5685-74ae-9e16-c7625020bf6d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/9KPsiMTvhLWJ.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1277,7 +1277,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-bb32-767f-a6bc-2749975ab065",
+              "id": "01a23aa8-5685-7633-b125-a5f5b5092b3b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/7U1m3W680RLu.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1285,7 +1285,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-bb32-76b6-bf72-2ffde4ebfc47",
+              "id": "01a23aa8-5685-7669-a4a9-953ecad54f31",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/uxmHBSIoy1iv.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1293,7 +1293,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-bb32-7878-86be-c0d2001dad28",
+              "id": "01a23aa8-5685-76d6-9b2f-0bcabff5d61e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/Nx8PYIqQVfWr.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1301,7 +1301,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-bb32-7a32-911e-a8e08206dc70",
+              "id": "01a23aa8-5685-7788-acab-0708eb1a9314",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/eQUMGYBubN8v.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1309,7 +1309,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-bb32-7a69-a601-ad45647e2171",
+              "id": "01a23aa8-5685-77bf-acf6-28be6dd70e8b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/7os98ftgBvw3.jpg",
               "sortOrder": 7,
               "description": "",
@@ -1317,7 +1317,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-bb32-7afa-9773-e9e35f369aa7",
+              "id": "01a23aa8-5685-785e-957c-e99a4b46bdd1",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/wxQ2Z8GB05rL.jpg",
               "sortOrder": 8,
               "description": "",
@@ -1332,7 +1332,7 @@
     },
     {
       "id": "3b294fb7-35cd-4636-8b38-6218982d5edd",
-      "name": "별 아홉(3층,오션뷰,스파,복층)",
+      "name": "별 아홉(3층,오션뷰,스파,복층,애견불가)",
       "description": "복층형, 거실1+침대룸(퀸침대1)+주방1+화장실1\r\n바다전망, 24.00평\r\n스파/월풀,TV,에어컨,냉장고,취사시설/도구,전기밥솥,전자레인지,욕실용품,남녀공용,금연,와이파이",
       "roomInfo": "",
       "usageGuide": "복층형:\r\n-1층: 거실+주방+화장실\r\n-2층: 침대룸(퀸)\r\n\r\n[인원추가]\r\n성인(8세부터 ~ 성인) : 1인 20,000원\r\n아동(24개월 초과 ~ 7세) : 1인 10,000원\r\n유아(24개월 이하) : 무료이나 인원수에 포함 \r\n※ 침구추가시 10,000원\r\n※ 인원추가비용에 침구류 미포함으로 별도 결제필요\r\n※ 현장결제\r\n\r\n※ 인원 기준에 따라 추가요금이 적용될 수 있으며, 허위 인원 등록 시 입실이 제한될 수 있습니다.",
@@ -1401,7 +1401,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a22b00-ba2a-7fee-95e0-79f75551db4b",
+              "id": "01a23aa8-9f88-7157-82b1-b5c29e8671d0",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/LJxb3ThvMtji.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1411,7 +1411,7 @@
           ],
           "interior": [
             {
-              "id": "01a22b00-ba2b-718e-a1dc-dc2ae5b3075b",
+              "id": "01a23aa8-9f88-7294-900c-ce3d4a8de6dc",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/7qTEutJIO4Gb.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1419,7 +1419,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-ba2b-73d2-a0ba-125a1f9258f9",
+              "id": "01a23aa8-9f88-7320-9502-5a9d9b1324cd",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/WX8eO4Q0mdy1.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1427,7 +1427,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-ba2b-7502-8299-36a63873524c",
+              "id": "01a23aa8-9f88-7368-b540-92c1730fce6b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/bKd3XxjzZoG9.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1435,7 +1435,7 @@
               "blockId": null
             },
             {
-              "id": "01a22b00-ba2b-75a3-8246-601ab2b94527",
+              "id": "01a23aa8-9f88-738b-b768-36dbb8717019",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/haAKDFbucsC6.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1450,7 +1450,7 @@
     },
     {
       "id": "7e27c5fb-2b6d-4d7a-85c2-6198948f9bc3",
-      "name": "달 다섯(2층,오션뷰,스파)",
+      "name": "달 다섯(2층,오션뷰,스파,애견동반유료)",
       "description": "원룸형, 침대룸(퀸침대1)+주방1+화장실1\r\n바다전망, 18.00평\r\n스파/월풀,TV,에어컨,냉장고,취사시설/도구,전기밥솥,전자레인지,욕실용품,남녀공용,금연,와이파이",
       "roomInfo": "",
       "usageGuide": "원룸형: 침대룸1(퀸)+주방+화장실\r\n\r\n[인원추가]\r\n성인(8세부터 ~ 성인) : 1인 20,000원\r\n아동(24개월 초과 ~ 7세) : 1인 10,000원\r\n유아(24개월 이하) : 무료이나 인원수에 포함 \r\n※ 침구추가시 10,000원\r\n※ 인원추가비용에 침구류 미포함으로 별도 결제필요\r\n※ 현장결제\r\n\r\n※ 인원 기준에 따라 추가요금이 적용될 수 있으며, 허위 인원 등록 시 입실이 제한될 수 있습니다.",
@@ -1519,7 +1519,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a1f6e7-aed9-7e66-b7a9-ec16747d1e2d",
+              "id": "01a23aab-5fa3-77ac-82c6-9ff60f16e765",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/021mjJqWzHdP.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1529,7 +1529,7 @@
           ],
           "interior": [
             {
-              "id": "01a1f6e7-aed9-7f14-b983-f7e614fe1fc4",
+              "id": "01a23aab-5fa3-7850-b7d4-b04fcf378671",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/Tv7HFS1IsGEn.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1537,7 +1537,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-aed9-7fb2-9dee-30e690f56cb4",
+              "id": "01a23aab-5fa3-790a-a495-30ee8d19b266",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/FolVhA6BzsQN.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1545,7 +1545,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-aeda-70fa-b626-707515cea510",
+              "id": "01a23aab-5fa3-79e8-81c9-dbafa651aedc",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/24shQdN0AL8w.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1553,7 +1553,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-aeda-717f-85fc-774b4ff15215",
+              "id": "01a23aab-5fa3-7b1e-84ff-f2450c0fff99",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/jflKJMHr0GWU.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1561,7 +1561,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-aeda-71f3-a72d-f95196eb11d3",
+              "id": "01a23aab-5fa3-7c54-8a8a-a1dfbf7b51e3",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/g30NjXdHcCJG.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1569,7 +1569,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-aeda-7463-b4bd-09fcff62fe61",
+              "id": "01a23aab-5fa3-7d91-a63d-8d74661c8ef7",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/yz4ZlenxVNQ8.jpg",
               "sortOrder": 7,
               "description": "",
@@ -1577,7 +1577,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-aeda-76ee-9765-efd599addb4e",
+              "id": "01a23aab-5fa3-7e50-8666-664949fa75c7",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/2Tq4jK7pRdzl.jpg",
               "sortOrder": 8,
               "description": "",
@@ -1585,7 +1585,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-aeda-789d-8072-f9c623d9c1a9",
+              "id": "01a23aab-5fa3-7f9b-94ba-1ca6dffb141d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/UQk9r8LY4eyI.jpg",
               "sortOrder": 9,
               "description": "",
@@ -1593,7 +1593,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-aeda-7c1a-b608-1b44ee2073ec",
+              "id": "01a23aab-5fa4-7052-9be6-0f17273d2aad",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/CYJ2XQdVAwL6.jpg",
               "sortOrder": 10,
               "description": "",
@@ -1608,7 +1608,7 @@
     },
     {
       "id": "67108e1d-9d33-46f0-9bce-6b5f121fd36a",
-      "name": "달 여섯(2층,오션뷰,스파)",
+      "name": "달 여섯(2층,오션뷰,스파,애견동반유료)",
       "description": "원룸형, 침대룸(퀸침대1)+주방1+화장실1\r\n바다전망, 15.00평\r\n스파/월풀,TV,에어컨,냉장고,취사시설/도구,전기밥솥,전자레인지,욕실용품,남녀공용,금연,와이파이",
       "roomInfo": "",
       "usageGuide": "원룸형: 침대룸1(퀸)+주방+화장실\r\n\r\n[인원추가]\r\n성인(8세부터 ~ 성인) : 1인 20,000원\r\n아동(24개월 초과 ~ 7세) : 1인 10,000원\r\n유아(24개월 이하) : 무료이나 인원수에 포함 \r\n※ 침구추가시 10,000원\r\n※ 인원추가비용에 침구류 미포함으로 별도 결제필요\r\n※ 현장결제\r\n\r\n※ 인원 기준에 따라 추가요금이 적용될 수 있으며, 허위 인원 등록 시 입실이 제한될 수 있습니다.",
@@ -1677,7 +1677,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a1f6e7-b281-70ae-a86b-48b977cfe5f5",
+              "id": "01a23aab-34d5-7f29-981e-1794d5bff001",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/HvXhNbE4VWpK.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1687,7 +1687,7 @@
           ],
           "interior": [
             {
-              "id": "01a1f6e7-b281-720f-a340-5d6cb9f98d1b",
+              "id": "01a23aab-34d5-7fb8-a4b5-a23fe59fac9a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/pXhqTCnFHQtN.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1695,7 +1695,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-b281-72ad-bb1f-1a41a40e9306",
+              "id": "01a23aab-34d6-7253-aa36-1b0627515f05",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/wSKjiny1ad35.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1703,7 +1703,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-b281-72d3-b8c2-c0be619ee56a",
+              "id": "01a23aab-34d6-7312-a8c5-93f82b95d09b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/G8RoJOInySwu.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1711,7 +1711,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-b281-731a-9cb6-44b31cf44deb",
+              "id": "01a23aab-34d6-73d0-99cb-5a7383e29457",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/JEAh8P54QGDR.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1719,7 +1719,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-b281-7383-adbe-2efea486c8cc",
+              "id": "01a23aab-34d6-7518-a02d-892465e2572e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/mOF6xKJqDgXr.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1727,7 +1727,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-b281-73c2-ba6a-eb4854f55cfd",
+              "id": "01a23aab-34d6-75ac-8dd7-bd5ad2405275",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/R7gtku4McnpE.jpg",
               "sortOrder": 7,
               "description": "",
@@ -1735,7 +1735,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-b281-73e4-ac13-5f8b56bf39b4",
+              "id": "01a23aab-34d6-75e2-b0ce-9ccbc6aebf45",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/CkF9h5n8WvPq.jpg",
               "sortOrder": 8,
               "description": "",
@@ -1743,7 +1743,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-b281-7422-b298-a1f906fede6f",
+              "id": "01a23aab-34d6-7650-aff7-a0ba30beef9d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/jM6efRuOWTQa.jpg",
               "sortOrder": 9,
               "description": "",
@@ -1751,7 +1751,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-b281-74fa-8b60-8f0af7617797",
+              "id": "01a23aab-34d6-7702-8ab2-1bd6519f97e1",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/da1749zClLxT.jpg",
               "sortOrder": 10,
               "description": "",
@@ -1759,7 +1759,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-b281-7554-a4da-9002e2cc0250",
+              "id": "01a23aab-34d6-7737-92e8-c873b5b9ed7b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2024/03/27/dfQgToH6kL1U.jpg",
               "sortOrder": 11,
               "description": "",
@@ -1774,7 +1774,7 @@
     },
     {
       "id": "f62a207c-55a6-4c2e-9ea8-626974b624d6",
-      "name": "달 일곱(3층,오션뷰,스파,복층)",
+      "name": "달 일곱(3층,오션뷰,스파,복층,애견동반유료)",
       "description": "복층형, 거실1+침대룸(퀸침대1)+주방1+화장실1\r\n바다전망, 24.00평\r\n스파/월풀,TV,에어컨,냉장고,취사시설/도구,전기밥솥,전자레인지,욕실용품,남녀공용,금연,와이파이",
       "roomInfo": "",
       "usageGuide": "복층형:\r\n-1층: 거실+주방+화장실\r\n-2층: 침대룸(퀸)\r\n\r\n[인원추가]\r\n성인(8세부터 ~ 성인) : 1인 20,000원\r\n아동(24개월 초과 ~ 7세) : 1인 10,000원\r\n유아(24개월 이하) : 무료이나 인원수에 포함 \r\n※ 침구추가시 10,000원\r\n※ 인원추가비용에 침구류 미포함으로 별도 결제필요\r\n※ 현장결제\r\n\r\n※ 인원 기준에 따라 추가요금이 적용될 수 있으며, 허위 인원 등록 시 입실이 제한될 수 있습니다.",
@@ -1843,7 +1843,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a1f6e7-b2e0-7847-b96e-3e60bcaa6954",
+              "id": "01a23aab-3546-787a-ba00-06dd8b0b9e3b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/s0514mhIkKDq.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1853,7 +1853,7 @@
           ],
           "interior": [
             {
-              "id": "01a1f6e7-b2e0-78be-ae58-616746f7b286",
+              "id": "01a23aab-3546-7934-9c09-c34b07cb6b44",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/dcOw5BVIhyuW.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1861,7 +1861,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-b2e0-79f3-86c4-9d9b5dda75a7",
+              "id": "01a23aab-3546-7a4e-8ee2-3581f76f2762",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/MW3QDvG69mAZ.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1869,7 +1869,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-b2e0-7a52-838b-3b4d2e73dc54",
+              "id": "01a23aab-3546-7aed-8dd8-cd0574e2567e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/MJmvuqy0doNe.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1877,7 +1877,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-b2e0-7bb8-bf07-a31694905b22",
+              "id": "01a23aab-3546-7bd3-bfbc-bc204bdfc45b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/SMBasA08kQc4.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1892,7 +1892,7 @@
     },
     {
       "id": "91532a70-050c-400a-a1a6-1c897a84061e",
-      "name": "달 여덟(3층,오션뷰,풀빌라,복층)",
+      "name": "달 여덟(3층,오션뷰,풀빌라,복층,애견동반유료)",
       "description": "복층형, 거실1+침대룸(퀸침대1)+주방1+화장실1+개별수영장\r\n바다전망, 27.00평\r\n풀빌라,개별수영장,TV,에어컨,냉장고,취사시설/도구,전기밥솥,전자레인지,욕실용품,남녀공용,금연,와이파이",
       "roomInfo": "",
       "usageGuide": "복층형:\r\n-1층: 거실+주방+화장실+개별수영장\r\n-2층: 침대룸(퀸)\r\n\r\n[인원추가]\r\n성인(8세부터 ~ 성인) : 1인 20,000원\r\n아동(24개월 초과 ~ 7세) : 1인 10,000원\r\n유아(24개월 이하) : 무료이나 인원수에 포함 \r\n※ 침구추가시 10,000원\r\n※ 인원추가비용에 침구류 미포함으로 별도 결제필요\r\n※ 현장결제\r\n\r\n※ 인원 기준에 따라 추가요금이 적용될 수 있으며, 허위 인원 등록 시 입실이 제한될 수 있습니다.",
@@ -1962,7 +1962,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a1f6e7-af49-7f61-ac5d-0764d2d2cb81",
+              "id": "01a23aab-35a8-72dc-9a32-77bd73a0d4c0",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/ewMIfDydVioX.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1972,7 +1972,7 @@
           ],
           "interior": [
             {
-              "id": "01a1f6e7-af4a-74df-9026-3180f4e1d51e",
+              "id": "01a23aab-35a8-7665-b3e4-b4af0c32b4ba",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/s7dLbgKuWBJc.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1980,7 +1980,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-af4a-7542-a122-9ac08cf4d813",
+              "id": "01a23aab-35a8-7758-b970-6e55b9d3e27a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/EbQBRkSFTxu8.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1988,7 +1988,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-af4a-7643-acce-80b369b67cd3",
+              "id": "01a23aab-35a8-77f5-b389-eac79fd8571a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/QDSK4fegV7M5.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1996,7 +1996,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-af4a-7743-af2f-8fd7a8416617",
+              "id": "01a23aab-35a8-78d5-b848-847c7b228f4c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/d6GTMW0wRzqg.jpg",
               "sortOrder": 5,
               "description": "",
@@ -2004,7 +2004,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-af4a-7783-afb2-3c5bf5c62cc4",
+              "id": "01a23aab-35a8-7907-9689-5266f7ff3b99",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/me5hJzPoQlw6.jpg",
               "sortOrder": 6,
               "description": "",
@@ -2012,7 +2012,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-af4a-7849-b04a-366f67bbc7c8",
+              "id": "01a23aab-35a8-798f-8355-8d6add7a12f3",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/btK1J5uxfEdN.jpg",
               "sortOrder": 7,
               "description": "",
@@ -2020,7 +2020,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-af4a-7925-9f70-d30da19dfccf",
+              "id": "01a23aab-35a8-7a8e-802f-e42d079fdb0c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/Z6TR8PVXuNvs.jpg",
               "sortOrder": 8,
               "description": "",
@@ -2035,7 +2035,7 @@
     },
     {
       "id": "69b1762a-8495-416a-999f-8ac8deb42ce3",
-      "name": "달 아홉(3층,오션뷰,스파,복층)",
+      "name": "달 아홉(3층,오션뷰,스파,복층,애견동반유료)",
       "description": "복층형, 거실1+침대룸(퀸침대1)+주방1+화장실1\r\n바다전망, 24.00평\r\n스파/월풀,TV,에어컨,냉장고,취사시설/도구,전기밥솥,전자레인지,욕실용품,남녀공용,금연,와이파이",
       "roomInfo": "",
       "usageGuide": "복층형:\r\n-1층: 거실+주방+화장실\r\n-2층: 침대룸(퀸)\r\n\r\n[인원추가]\r\n성인(8세부터 ~ 성인) : 1인 20,000원\r\n아동(24개월 초과 ~ 7세) : 1인 10,000원\r\n유아(24개월 이하) : 무료이나 인원수에 포함 \r\n※ 침구추가시 10,000원\r\n※ 인원추가비용에 침구류 미포함으로 별도 결제필요\r\n※ 현장결제\r\n\r\n※ 인원 기준에 따라 추가요금이 적용될 수 있으며, 허위 인원 등록 시 입실이 제한될 수 있습니다.",
@@ -2104,7 +2104,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a1f6e7-afc5-7542-96e2-a97f8438a6ea",
+              "id": "01a23aab-360f-7ace-86e8-b90f0625cf81",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/5ATzBwpbcud6.jpg",
               "sortOrder": 1,
               "description": "",
@@ -2114,7 +2114,7 @@
           ],
           "interior": [
             {
-              "id": "01a1f6e7-afc5-76ed-a9c7-a9d9de3c8762",
+              "id": "01a23aab-360f-7b4f-a5bf-31a2ac774315",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/UpfSD6XJsuCl.jpg",
               "sortOrder": 2,
               "description": "",
@@ -2122,7 +2122,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-afc5-7845-b635-519873459600",
+              "id": "01a23aab-360f-7bcb-a2c1-62bda5228079",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/VKHOE9enYPUf.jpg",
               "sortOrder": 3,
               "description": "",
@@ -2130,7 +2130,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-afc5-7a1d-9a42-fed7c9c3166a",
+              "id": "01a23aab-360f-7c17-9f54-f3ce116bf025",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/MqaQWHkO2R8F.jpg",
               "sortOrder": 4,
               "description": "",
@@ -2138,7 +2138,7 @@
               "blockId": null
             },
             {
-              "id": "01a1f6e7-afc5-7a9d-aaab-3b3d783ac3f3",
+              "id": "01a23aab-360f-7c3c-8d64-fd6c1815ce42",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/06/25/sl8qIAd7fhxr.jpg",
               "sortOrder": 5,
               "description": "",
@@ -2973,7 +2973,6 @@
       "roomtypes": [
         {
           "id": "586b27fd-bbc3-4cc4-bfe8-b2fe5bc90c66",
-          "name": "별 넷(2층,오션뷰,스파)",
           "images": [
             {
               "id": "01a22baa-07c4-7cbc-a545-edbbd40eef2f",
@@ -3125,7 +3124,6 @@
         },
         {
           "id": "d88efd97-a190-4ed0-959e-54f457e1c257",
-          "name": "별 다섯(2층,오션뷰,스파)",
           "images": [
             {
               "id": "01a22baa-0825-7212-a883-6133efa9979e",
@@ -3277,7 +3275,6 @@
         },
         {
           "id": "eb910a1b-3993-4560-8825-1a06c989ecc6",
-          "name": "별 여섯(2층,오션뷰,스파)",
           "images": [
             {
               "id": "01a22baa-088e-78d2-9d4b-853f579819ea",
@@ -3438,7 +3435,6 @@
         },
         {
           "id": "8b71407e-7f30-40a8-9128-f7d1bbe0a0e9",
-          "name": "별 일곱(3층,오션뷰,스파,복층)",
           "images": [
             {
               "id": "01a22baa-0908-7865-a93f-46b477b80608",
@@ -3545,7 +3541,6 @@
         },
         {
           "id": "ce04cf1d-efc0-47fa-9437-2912bfb0dd28",
-          "name": "별 여덟(3층,오션뷰,풀빌라,복층)",
           "images": [
             {
               "id": "01a22baa-0955-7922-8e97-3a6a4ccea518",
@@ -3688,7 +3683,6 @@
         },
         {
           "id": "3b294fb7-35cd-4636-8b38-6218982d5edd",
-          "name": "별 아홉(3층,오션뷰,스파,복층)",
           "images": [
             {
               "id": "01a22baa-09a3-736a-8ba7-5288554ea0b8",
@@ -3786,7 +3780,6 @@
         },
         {
           "id": "7e27c5fb-2b6d-4d7a-85c2-6198948f9bc3",
-          "name": "달 다섯(2층,오션뷰,스파)",
           "images": [
             {
               "id": "01a22baa-09f5-7f04-9fc1-7cfde41c0420",
@@ -3938,7 +3931,6 @@
         },
         {
           "id": "67108e1d-9d33-46f0-9bce-6b5f121fd36a",
-          "name": "달 여섯(2층,오션뷰,스파)",
           "images": [
             {
               "id": "01a22baa-0a62-7b46-882c-884cb9b886f5",
@@ -4099,7 +4091,6 @@
         },
         {
           "id": "f62a207c-55a6-4c2e-9ea8-626974b624d6",
-          "name": "달 일곱(3층,오션뷰,스파,복층)",
           "images": [
             {
               "id": "01a22baa-0ad9-77a8-81b4-577f7985bc18",
@@ -4188,7 +4179,6 @@
         },
         {
           "id": "91532a70-050c-400a-a1a6-1c897a84061e",
-          "name": "달 여덟(3층,오션뷰,풀빌라,복층)",
           "images": [
             {
               "id": "01a22baa-0b10-7aa8-be14-4d91c902c69d",
@@ -4331,7 +4321,6 @@
         },
         {
           "id": "69b1762a-8495-416a-999f-8ac8deb42ce3",
-          "name": "달 아홉(3층,오션뷰,스파,복층)",
           "images": [
             {
               "id": "01a22baa-0b75-7133-8f37-da17b1a8907e",
